@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
-  <head>
+
+<head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
@@ -16,9 +17,9 @@
     <!-- Your own stylesheet, for the few things utilities cannot say. It is also
          what switches on the Tailwind IntelliSense extension — see styles.css. -->
     <link rel="stylesheet" href="styles.css" />
-  </head>
+</head>
 
-  <body>
+<body>
     <!--
       This file is yours to type.
 
@@ -50,6 +51,62 @@
          image, and the search controls. A page has one h1, and this is where it
          goes. The search controls are real form elements even though nothing is
          submitted anywhere yet — a label belongs to every one of them. -->
+    <section id="hero" class="bg-[#fef7f2] py-12">
+        <div class="container px-10 -mb-60">
+            <div class="flex flex-col md:flex-row">
+                <div class=" flex flex-col items-center gap-4">
+                    <h1 class="text-3xl font-extrabold">Find Your Dream Cat</h1>
+                    <p class="text-gray-600">Explore our curated selection of exquisite cats
+                        meticulously tailored to your unique dream cat vision.</p>
+                    <a href="#" id="signup"
+                        class="m-1 block text-white bg-[#2B1B12] rounded-md py-2 px-15 hover:bg-[#2B3B32]">sign up</a>
+                </div>
+                <figure class="m-6">
+                    <img src="assets/hero-kitten.png" alt="Kitten to be adopted">
+                </figure>
+            </div>
+            <div class="flex-1 mb-12 -mt-20">
+                <form class="flex flex-col gap-6 bg-[#DDC7BB] m-6 p-6 rounded-xl md:flex-row">
+                    <div class="relative md:flex-1">
+                        <label for="location" class="sr-only">Location</label>
+                        <input type="text" id="location" name="location" placeholder="Location"
+                            class="mt-1 w-full border bg-[#FBF5F1] border-gray-300 rounded-md shadow-sm py-2 px-3 pr-10 focus:outline-none focus:ring-blue-500 focus:border-blue-500" />
+                        <svg class="absolute right-3 top-1/2 -translate-y-1/2 text-[#695346]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <div class="relative md:flex-1">
+                        <label for="size" class="sr-only">Size</label>
+                        <input type="text" id="size" name="size" placeholder="Size"
+                            class="mt-1  w-full border bg-[#FBF5F1] border-gray-300 rounded-md shadow-sm py-2 px-3 pr-10 focus:outline-none focus:ring-blue-500 focus:border-blue-500" />
+                        <svg class="absolute right-3 top-1/2 -translate-y-1/2 text-[#695346]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
+                            <path d="m14.5 12.5 2-2" />
+                            <path d="m11.5 9.5 2-2" />
+                            <path d="m8.5 6.5 2-2" />
+                            <path d="m17.5 15.5 2-2" />
+                        </svg>
+                    </div>
+                    <div class="relative md:flex-1">
+                        <label for="colour" class="sr-only"></label>
+                        <input type="text" id="colour" name="colour" placeholder="Colour"
+                            class="mt-1 w-full border bg-[#FBF5F1] border-gray-300 rounded-md shadow-sm py-2 px-3 pr-10 focus:outline-none focus:ring-blue-500 focus:border-blue-500" />
+                        <svg class="absolute right-3 top-1/2 -translate-y-1/2 text-[#695346]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" />
+                            <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                            <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                            <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                            <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                        </svg>
+                    </div>
+                    <button type="submit"
+                        class="mt-1 w-full md:flex-1 text-white bg-[#2B1B12] rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500 hover:bg-[#2B3B32]">search</button>
+                </form>
+            </div>
+        </div>
+    </section>
 
     <!-- T3 — "We help you find" section, with the stats row.
          An image beside a block of text, and three numbers with captions. Ask
@@ -84,5 +141,6 @@
          The logo, the columns of links, whatever legal text you decide belongs.
          Footers are where heading levels and list markup quietly go wrong,
          because it looks like decoration and is not. -->
-  </body>
+</body>
+
 </html>
