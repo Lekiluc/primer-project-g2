@@ -1,0 +1,15 @@
+{
+  "student": "26senf-sandbox",
+  "unlocks": [
+    {
+      "task": "T2",
+      "at": "2026-12-23T10:57:32.955Z",
+      "route": "written",
+      "branch": "t5-popular-cats",
+      "commits": [
+        "635716885761b4699c4c63261c37ba7391b191e3",
+        "1ef7a8a2687d634208a2f0346c5dbc91dc7a8fc7"
+      ]
+    }
+  ]
+}
