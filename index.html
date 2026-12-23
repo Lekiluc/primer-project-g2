@@ -51,11 +51,12 @@
          image, and the search controls. A page has one h1, and this is where it
          goes. The search controls are real form elements even though nothing is
          submitted anywhere yet — a label belongs to every one of them. -->
+         <!-- TODO Hero Text weiter nach rechts und aufpassen, dass nichts mit dem Form überlappt -->
     <section id="hero" class="bg-[#FEF7F2] px-10 pt-12 -mb-30">
-        <div id="container-hero" class="flex flex-col md:flex-row">
-            <div id="container-hero-text" class="flex flex-col items-center gap-4">
+        <div id="container-hero" class="flex flex-col md:flex-row md:items-center">
+            <div id="container-hero-text" class="flex flex-col items-center text-center gap-4 md:w-1/2">
                 <h1 class="text-4xl font-extrabold">Find Your Dream Cat</h1>
-                <p class="text-gray-600">Explore our curated selection of exquisite cats
+                <p class="text-gray-600 max-w-70">Explore our curated selection of exquisite cats
                     meticulously tailored to your unique dream cat vision.</p>
                 <a href="#" id="signup"
                     class="m-1 block text-white bg-[#2B1B12] rounded-md py-2 px-15 hover:bg-[#2B3B32]">sign up</a>
@@ -65,13 +66,14 @@
             </figure>
         </div>
         <div id="container-search" class="flex-1 mb-12 -mt-20 justify-items-center">
-            <form id="container-search-form" class="flex flex-col gap-6 bg-[#DDC7BB] m-6 p-6 rounded-xl max-w-[70%] md:flex-row">
-                <div class="absolute md:flex-1">
+            <form id="container-search-form"
+                class="flex flex-col gap-6 bg-[#DDC7BB] m-6 p-6 rounded-xl max-w-[70%] md:flex-row">
+                <div class="relative md:flex-1">
                     <label for="location" class="sr-only">Location</label>
                     <input type="text" id="location" name="location" placeholder="Location"
                         class="mt-1 w-full border bg-[#FBF5F1] border-gray-300 rounded-md shadow-sm py-2 px-3 pr-10 focus:outline-none focus:ring-blue-500 focus:border-blue-500" />
-                    <svg class="absolute right-3 top-1/2 -translate-y-1/2 text-[#695346]" aria-hidden="true"
-                        xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none"
+                    <svg class="absolute right-3 top-1/2 -translate-y-1/2  text-[#695346]" aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path
                             d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
@@ -83,7 +85,7 @@
                     <input type="text" id="size" name="size" placeholder="Size"
                         class="mt-1  w-full border bg-[#FBF5F1] border-gray-300 rounded-md shadow-sm py-2 px-3 pr-10 focus:outline-none focus:ring-blue-500 focus:border-blue-500" />
                     <svg class="absolute right-3 top-1/2 -translate-y-1/2 text-[#695346]" aria-hidden="true"
-                        xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none"
+                        xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path
                             d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
@@ -98,7 +100,7 @@
                     <input type="text" id="colour" name="colour" placeholder="Colour"
                         class="mt-1 w-full border bg-[#FBF5F1] border-gray-300 rounded-md shadow-sm py-2 px-3 pr-10 focus:outline-none focus:ring-blue-500 focus:border-blue-500" />
                     <svg class="absolute right-3 top-1/2 -translate-y-1/2 text-[#695346]" aria-hidden="true"
-                        xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" fill="none"
+                        xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path
                             d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" />
@@ -142,8 +144,8 @@
                 <img class="" src="assets/cat_testimonials.jpg" alt="cat layng on the side">
                 <div class="px-10">
                     <h3 class="py-2 text-center font-bold">The First One</h3>
-                    <div class="grid grid-cols-[repeat(auto-fit,minmax(9rem,1fr))] gap-x-10 justify-center">
-                        
+                    <div class="flex flex-wrap gap-x-10 justify-center">
+                        <div class="flex flex-wrap gap-x-10">
                             <div class="flex items-center gap-2 py-2">
                                 <svg class="shrink-0 text-[#695346]" aria-hidden="true"
                                     xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
@@ -167,9 +169,10 @@
                                     <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
                                     <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
                                 </svg>
-                                <p class="">orange</p>
+                                <p class="whitespace-nowrap">orange</p>
                             </div>
-                        
+                        </div>
+                        <div class="flex flex-wrap gap-x-10">
                             <div class="flex items-center gap-2 py-2">
                                 <svg class="shrink-0 text-[#695346]" aria-hidden="true"
                                     xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
@@ -182,7 +185,7 @@
                                     <path d="m8.5 6.5 2-2" />
                                     <path d="m17.5 15.5 2-2" />
                                 </svg>
-                                <p class="">small</p>
+                                <p class="whitespace-nowrap">small</p>
                             </div>
                             <div class="flex items-center gap-2 py-2">
                                 <svg class="shrink-0 text-[#695346]" aria-hidden="true"
@@ -193,75 +196,12 @@
                                     <circle cx="12" cy="12" r="2" />
                                     <path d="M6 12h.01M18 12h.01" />
                                 </svg>
-                                <p class="">$500</p>
-                            </div>
-                        
-                    </div>
-                    <a class="my-4 block text-white bg-[#2B1B12] rounded-md py-2 px-2 text-center hover:bg-[#2B3B32]" href:"#">see
-                        details</a>
-                </div>
-            </article>
-            <article class="basis-50 shrink grow bg-[#dfc9bd] min-w-10 rounded-2xl overflow-hidden">
-                <img class="" src="assets/cat_testimonials.jpg" alt="cat layng on the side">
-                <div class="px-10">
-                    <h3 class="py-2 text-center font-bold">The First One</h3>
-                    <div class="flex flex-wrap gap-x-10 justify-center -translate-x-5">
-                        <div class="flex flex-wrap gap-x-10">
-                            <div class="py-2">
-                                <svg class="absolute text-[#695346]" aria-hidden="true"
-                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round">
-                                    <path
-                                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
-                                    <circle cx="12" cy="10" r="3" />
-                                </svg>
-                                <p class="translate-x-7">San Francisco</p>
-                            </div>
-                            <div class="py-2">
-                                <svg class="absolute text-[#695346]" aria-hidden="true"
-                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round">
-                                    <path
-                                        d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" />
-                                    <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
-                                    <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
-                                    <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
-                                    <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
-                                </svg>
-                                <p class="translate-x-7">orange</p>
-                            </div>
-                        </div>
-                        <div class="flex flex-wrap gap-x-10">
-                            <div class="py-2">
-                                <svg class="absolute text-[#695346]" aria-hidden="true"
-                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round">
-                                    <path
-                                        d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
-                                    <path d="m14.5 12.5 2-2" />
-                                    <path d="m11.5 9.5 2-2" />
-                                    <path d="m8.5 6.5 2-2" />
-                                    <path d="m17.5 15.5 2-2" />
-                                </svg>
-                                <p class="translate-x-7">small</p>
-                            </div>
-                            <div class="py-2">
-                                <svg class="absolute text-[#695346]" aria-hidden="true"
-                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"
-                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" class="lucide lucide-banknote preview-icon">
-                                    <rect width="20" height="12" x="2" y="6" rx="2" />
-                                    <circle cx="12" cy="12" r="2" />
-                                    <path d="M6 12h.01M18 12h.01" />
-                                </svg>
-                                <p class="translate-x-7">$500</p>
+                                <p class="whitespace-nowrap">$500</p>
                             </div>
                         </div>
                     </div>
-                    <a class="my-4 block text-white bg-[#2B1B12] rounded-md py-2 px-2 text-center hover:bg-[#2B3B32]">see
+                    <a class="my-4 block text-white bg-[#2B1B12] rounded-md py-2 px-2 text-center hover:bg-[#2B3B32]"
+                        href="#">see
                         details</a>
                 </div>
             </article>
@@ -271,8 +211,8 @@
                     <h3 class="py-2 text-center font-bold">The First One</h3>
                     <div class="flex flex-wrap gap-x-10 justify-center">
                         <div class="flex flex-wrap gap-x-10">
-                            <div class="py-2">
-                                <svg class="absolute text-[#695346]" aria-hidden="true"
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
                                     xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                     stroke-linejoin="round">
@@ -280,11 +220,11 @@
                                         d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
                                     <circle cx="12" cy="10" r="3" />
                                 </svg>
-                                <p class="translate-x-7 whitespace-nowrap">San Francisco</p>
+                                <p class="whitespace-nowrap">San Francisco</p>
                             </div>
-                            <div class="py-2">
-                                <svg class="absolute text-[#695346]" aria-hidden="true"
-                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                     stroke-linejoin="round">
                                     <path
@@ -294,13 +234,13 @@
                                     <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
                                     <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
                                 </svg>
-                                <p class="translate-x-7">orange</p>
+                                <p class="whitespace-nowrap">orange</p>
                             </div>
                         </div>
                         <div class="flex flex-wrap gap-x-10">
-                            <div class="py-2">
-                                <svg class="absolute text-[#695346]" aria-hidden="true"
-                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                     stroke-linejoin="round">
                                     <path
@@ -310,22 +250,88 @@
                                     <path d="m8.5 6.5 2-2" />
                                     <path d="m17.5 15.5 2-2" />
                                 </svg>
-                                <p class="translate-x-7">small</p>
+                                <p class="whitespace-nowrap">small</p>
                             </div>
-                            <div class="py-2">
-                                <svg class="absolute text-[#695346]" aria-hidden="true"
-                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" class="lucide lucide-banknote preview-icon">
+                                    stroke-linejoin="round">
                                     <rect width="20" height="12" x="2" y="6" rx="2" />
                                     <circle cx="12" cy="12" r="2" />
                                     <path d="M6 12h.01M18 12h.01" />
                                 </svg>
-                                <p class="translate-x-7">$500</p>
+                                <p class="whitespace-nowrap">$500</p>
                             </div>
                         </div>
                     </div>
-                    <a class="my-4 block text-white bg-[#2B1B12] rounded-md py-2 px-2 text-center hover:bg-[#2B3B32]">see
+                    <a class="my-4 block text-white bg-[#2B1B12] rounded-md py-2 px-2 text-center hover:bg-[#2B3B32]"
+                        href="#">see
+                        details</a>
+                </div>
+            </article>
+            <article class="basis-50 shrink grow bg-[#dfc9bd] min-w-10 rounded-2xl overflow-hidden">
+                <img class="" src="assets/cat_testimonials.jpg" alt="cat layng on the side">
+                <div class="px-10">
+                    <h3 class="py-2 text-center font-bold">The First One</h3>
+                    <div class="flex flex-wrap gap-x-10 justify-center">
+                        <div class="flex flex-wrap gap-x-10">
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                                <p class="whitespace-nowrap">San Francisco</p>
+                            </div>
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" />
+                                    <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                                    <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                                    <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                                    <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                                </svg>
+                                <p class="whitespace-nowrap">orange</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-x-10">
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
+                                    <path d="m14.5 12.5 2-2" />
+                                    <path d="m11.5 9.5 2-2" />
+                                    <path d="m8.5 6.5 2-2" />
+                                    <path d="m17.5 15.5 2-2" />
+                                </svg>
+                                <p class="whitespace-nowrap">small</p>
+                            </div>
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <rect width="20" height="12" x="2" y="6" rx="2" />
+                                    <circle cx="12" cy="12" r="2" />
+                                    <path d="M6 12h.01M18 12h.01" />
+                                </svg>
+                                <p class="whitespace-nowrap">$500</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="my-4 block text-white bg-[#2B1B12] rounded-md py-2 px-2 text-center hover:bg-[#2B3B32]"
+                        href="#">see
                         details</a>
                 </div>
             </article>
