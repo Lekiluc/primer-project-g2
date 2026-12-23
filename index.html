@@ -66,7 +66,7 @@
         </div>
         <div id="container-search" class="flex-1 mb-12 -mt-20 justify-items-center">
             <form id="container-search-form" class="flex flex-col gap-6 bg-[#DDC7BB] m-6 p-6 rounded-xl max-w-[70%] md:flex-row">
-                <div class="relative md:flex-1">
+                <div class="absolute md:flex-1">
                     <label for="location" class="sr-only">Location</label>
                     <input type="text" id="location" name="location" placeholder="Location"
                         class="mt-1 w-full border bg-[#FBF5F1] border-gray-300 rounded-md shadow-sm py-2 px-3 pr-10 focus:outline-none focus:ring-blue-500 focus:border-blue-500" />
@@ -142,10 +142,10 @@
                 <img class="" src="assets/cat_testimonials.jpg" alt="cat layng on the side">
                 <div class="px-10">
                     <h3 class="py-2 text-center font-bold">The First One</h3>
-                    <div class="grid grid-cols-1 gap-x-10 justify-center sm:grid-cols-2 lg:grid-cols-4">
+                    <div class="grid grid-cols-[repeat(auto-fit,minmax(9rem,1fr))] gap-x-10 justify-center">
                         
                             <div class="flex items-center gap-2 py-2">
-                                <svg class="text-[#695346]" aria-hidden="true"
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
                                     xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                     stroke-linejoin="round">
@@ -153,11 +153,11 @@
                                         d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
                                     <circle cx="12" cy="10" r="3" />
                                 </svg>
-                                <p class="">San Francisco</p>
+                                <p class="whitespace-nowrap">San Francisco</p>
                             </div>
                             <div class="flex items-center gap-2 py-2">
-                                <svg class="text-[#695346]" aria-hidden="true"
-                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                     stroke-linejoin="round">
                                     <path
@@ -171,8 +171,8 @@
                             </div>
                         
                             <div class="flex items-center gap-2 py-2">
-                                <svg class="text-[#695346]" aria-hidden="true"
-                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                                     stroke-linejoin="round">
                                     <path
@@ -185,10 +185,10 @@
                                 <p class="">small</p>
                             </div>
                             <div class="flex items-center gap-2 py-2">
-                                <svg class="text-[#695346]" aria-hidden="true"
-                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22"
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" class="lucide lucide-banknote preview-icon">
+                                    stroke-linejoin="round">
                                     <rect width="20" height="12" x="2" y="6" rx="2" />
                                     <circle cx="12" cy="12" r="2" />
                                     <path d="M6 12h.01M18 12h.01" />
@@ -269,7 +269,7 @@
                 <img class="" src="assets/cat_testimonials.jpg" alt="cat layng on the side">
                 <div class="px-10">
                     <h3 class="py-2 text-center font-bold">The First One</h3>
-                    <div class="flex flex-wrap gap-x-10 justify-center -translate-x-5">
+                    <div class="flex flex-wrap gap-x-10 justify-center">
                         <div class="flex flex-wrap gap-x-10">
                             <div class="py-2">
                                 <svg class="absolute text-[#695346]" aria-hidden="true"
@@ -280,7 +280,7 @@
                                         d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
                                     <circle cx="12" cy="10" r="3" />
                                 </svg>
-                                <p class="translate-x-7">Dallas</p>
+                                <p class="translate-x-7 whitespace-nowrap">San Francisco</p>
                             </div>
                             <div class="py-2">
                                 <svg class="absolute text-[#695346]" aria-hidden="true"
