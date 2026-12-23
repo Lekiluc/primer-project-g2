@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="styles.css" />
 </head>
 
-<body>
+<body class="bg-[#E8DCC4] text-[#543E32]">
     <!--
       This file is yours to type.
 
@@ -45,7 +45,7 @@
          is an element that means "this is the site's navigation"; find it rather
          than saying so in a class name. On a phone this has to survive without
          JavaScript. -->
-     <header class="group bg-[#fef7f2] sticky top-0 z-50">
+     <header class="group sticky top-0 z-50 bg-[#E8DCC4]">
           <nav class="flex flex-row items-center justify-between p-10 pb-5 font-bold text-[#2B1B12]" aria-label="Main navigation">
                <a href="#" aria-label="Dwello Home">
                     <svg width="93" height="29" viewBox="0 0 93 29" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -80,7 +80,7 @@
                               <path d="M7.33383 10.9996C10.3713 10.9996 12.8336 8.53727 12.8336 5.49982C12.8336 2.46237 10.3713 0 7.33383 0C4.29638 0 1.834 2.46237 1.834 5.49982C1.83701 8.53603 4.29762 10.9966 7.33383 10.9996ZM7.33383 2.74991C8.85255 2.74991 10.0837 3.9811 10.0837 5.49982C10.0837 7.01855 8.85255 8.24973 7.33383 8.24973C5.8151 8.24973 4.58391 7.01855 4.58391 5.49982C4.58391 3.9811 5.8151 2.74991 7.33383 2.74991Z" fill="#2B1B12"/>
                          </svg>
                     </a>
-                    <a href="#" class="hidden bg-[#2B1B12] text-white ml-4 px-6 py-4 rounded-xl md:inline-block">
+                    <a href="#" class="hidden bg-[#2B1B12]  hover:bg-[#2B3B32] text-white ml-4 px-6 py-4 rounded-xl md:inline-block">
                          Sign up
                     </a>
                     <!-- DOKU: This is a hidden checkbox that opens and tailwind checks if it is toggled or not to display the menu -->
@@ -112,8 +112,7 @@
          image, and the search controls. A page has one h1, and this is where it
          goes. The search controls are real form elements even though nothing is
          submitted anywhere yet — a label belongs to every one of them. -->
-         <!-- TODO Hero Text weiter nach rechts und aufpassen, dass nichts mit dem Form überlappt -->
-    <section id="hero" class="bg-[#FEF7F2] px-10 pt-12 -mb-30">
+    <section id="hero" class=" px-10 pt-12 -mb-30">
         <div id="container-hero" class="flex flex-col md:flex-row md:items-center">
             <div id="container-hero-text" class="flex flex-col items-center text-center gap-4 md:w-1/2">
                 <h1 class="text-4xl font-extrabold">Find Your Dream Cat</h1>
@@ -128,7 +127,7 @@
         </div>
         <div id="container-search" class="flex-1 mb-12 -mt-20 justify-items-center">
             <form id="container-search-form"
-                class="flex flex-col gap-6 bg-[#DDC7BB] m-6 p-6 rounded-xl max-w-[70%] md:flex-row">
+                class="flex flex-col gap-6 bg-[#A8BFA1] m-6 p-6 rounded-xl max-w-[70%] md:flex-row">
                 <div class="relative md:flex-1">
                     <label for="location" class="sr-only">Location</label>
                     <input type="text" id="location" name="location" placeholder="Location"
@@ -185,9 +184,9 @@
          what the numbers *are* before you decide which element holds them. This
          is the first section where the phone and the desktop layouts genuinely
          differ. -->
-     <section class="bg-green-50 md:flex flex-row justify-center items-center md:flex-row-reverse">
+     <section class="md:flex flex-row justify-center items-center md:flex-row-reverse">
           <div class="md:flex flex-col justify-between">
-          <h2 class="font-bold m-4 mb-6 text-3xl text-gray-700 md:m-6">We Help You To Find Your Dream Cat</h2>
+          <h2 class="font-bold m-4 mb-6 text-3xl text-center md:m-6">We Help You To Find Your Dream Cat</h2>
           <p class="m-4.5">From playful kittens to loving adult cats, we help you find the perfect feline friend. Our dedicated team
                guides you through every step of the adoption journey, making sure you and your new companion are a
                perfect match.</p>
@@ -197,19 +196,19 @@
                     <div class="flex flex-col-reverse ml-5 md:ml-0">
 
                          <dt class="font-extrabold text-gray-800 md:font-extrabold text-[18px]">Cats Available</dt>
-                         <dd class="flex justify-center font-bold text-2xl text-green-700">18K+</dd>
+                         <dd class="flex justify-center font-bold text-2xl text-[#C57B57]">18K+</dd>
                     </div>
 
                    <div class="flex flex-col-reverse mr-5 md:mr-0">
 
                          <dt class="font-extrabold text-gray-800 md:font-extrabold text-[18px]">Cats Adopted</dt>
-                         <dd class="flex justify-center font-bold text-2xl text-green-700">26K+</dd>
+                         <dd class="flex justify-center font-bold text-2xl text-[#C57B57]">26K+</dd>
                     </div>
 
                     <div class="col-span-2 flex flex-col-reverse md:col-span-1">
 
                          <dt class="font-extrabold text-gray-800 md:font-extrabold text-[18px]">Happy Families</dt>
-                         <dd class="flex justify-center font-bold text-2xl text-green-700">22K+</dd>
+                         <dd class="flex justify-center font-bold text-2xl text-[#C57B57]">22K+</dd>
                     </div>
                </dl>
           </div>
@@ -225,12 +224,12 @@
          Four cards, each an icon, a short heading and a sentence. They are a
          set, and there is markup that says "these are a set". Watch your heading
          levels: these sit under the section's own heading. -->
-         <section class="m-5 mt-15">
-          <h2 class="font-extrabold text-2xl mb-4 md:text-4xl md:text-center">Why Choose Our Cats</h2>
-          <p class="md:mx-auto md:text-center">Our cats are raised with love, care, and attention. Every furry friend is unique, healthy, and ready to fill your home with endless cuddles and happiness!</p>
+         <section class="mt-15">
+          <h2 class="font-extrabold text-3xl mb-4  text-center">Why Choose Our Cats</h2>
+          <p class="mx-10 text-center md:mx-auto">Our cats are raised with love, care, and attention. Every furry friend is unique, healthy, and ready to fill your home with endless cuddles and happiness!</p>
 
-           <ul class="grid m-7 gap-6 md:grid-cols-2 lg:grid-cols-4">
-               <li class="rounded-2xl bg-[#DCC6BD] p-4">    
+           <ul class="grid m-7 mx-10 gap-6 md:grid-cols-2 lg:grid-cols-4">
+               <li class="rounded-2xl bg-[#A8BFA1] p-4">    
                     <div>
                          <img class="mb-3 bg-[#FBF5F1] rounded-2xl p-3" src="assets/cat.svg" alt="">
                          <h3 class="font-bold mb-3">Expert Cat Guidance</h3>
@@ -239,7 +238,7 @@
                     </div>
                </li> 
 
-               <li class="rounded-2xl bg-[#DCC6BD] p-4">
+               <li class="rounded-2xl bg-[#A8BFA1] p-4">
                     <div>
                          <img class="mb-3 bg-[#FBF5F1] rounded-2xl p-3" src="assets/paw-print.svg" alt="">
                          <h3 class="font-bold mb-3">Personalized Cats</h3>
@@ -248,7 +247,7 @@
                     </div>
                </li>
                
-               <li class="rounded-2xl bg-[#DCC6BD] p-4">
+               <li class="rounded-2xl bg-[#A8BFA1] p-4">
                     <div>
                          <img class="mb-3 bg-[#FBF5F1] rounded-2xl p-3" src="assets/shield-check.svg" alt="">
                          <h3 class="font-bold mb-3">Transparent Cats</h3>
@@ -257,7 +256,7 @@
                     </div>
                </li>
 
-               <li class="rounded-2xl bg-[#DCC6BD] p-4">
+               <li class="rounded-2xl bg-[#A8BFA1] p-4">
                     <div>
                          <img class="mb-3 bg-[#FBF5F1] rounded-2xl p-3" src="assets/award.svg" alt="">
                          <h3 class="font-bold mb-3">Exceptional Cats</h3>
@@ -277,11 +276,11 @@
          different content, so whatever you get right once you get right three
          times — and whatever you get wrong, likewise. Every image needs alt
          text that says something. -->
-    <section class="bg-[#FEF7F2] my-10 mb-28">
+    <section class=" my-10 mb-28">
         <h2 class="text-3xl font-extrabold text-center lg:max-w-[25%] mx-auto mb-10">Our Popular Cats</h2>
         <div class="flex flex-wrap gap-4 justify-center mx-10">
             <!-- class="flex flex-col gap-6 bg-[#DDC7BB] m-6 p-6 rounded-xl md:flex-row -->
-            <article class="basis-50 shrink grow bg-[#dfc9bd] min-w-10 rounded-2xl overflow-hidden">
+            <article class="basis-50 shrink grow bg-[#A8BFA1] min-w-10 rounded-2xl overflow-hidden">
                 <img class="" src="assets/cat_testimonials.jpg" alt="cat layng on the side">
                 <div class="px-10">
                     <h3 class="py-2 text-center font-bold">The First One</h3>
@@ -346,7 +345,7 @@
                         details</a>
                 </div>
             </article>
-            <article class="basis-50 shrink grow bg-[#dfc9bd] min-w-10 rounded-2xl overflow-hidden">
+            <article class="basis-50 shrink grow bg-[#A8BFA1] min-w-10 rounded-2xl overflow-hidden">
                 <img class="" src="assets/cat_testimonials.jpg" alt="cat layng on the side">
                 <div class="px-10">
                     <h3 class="py-2 text-center font-bold">The First One</h3>
@@ -411,7 +410,7 @@
                         details</a>
                 </div>
             </article>
-            <article class="basis-50 shrink grow bg-[#dfc9bd] min-w-10 rounded-2xl overflow-hidden">
+            <article class="basis-50 shrink grow  bg-[#A8BFA1] min-w-10 rounded-2xl overflow-hidden">
                 <img class="" src="assets/cat_testimonials.jpg" alt="cat layng on the side">
                 <div class="px-10">
                     <h3 class="py-2 text-center font-bold">The First One</h3>
@@ -484,14 +483,13 @@
          quotation and an element for saying who said it; using them is the
          point of FR004. The carousel dots in the design can stay as plain
          markup — nothing has to move. -->
-    <section class="bg-[#FEF7F2] py-10 mb-20">
+    <section class="py-10 mb-20">
         <h2 class="text-3xl font-extrabold text-center lg:max-w-[25%] mx-auto mb-10">
             What People Say
             About Dewllo
         </h2>
-        <!-- TODO: change color -->
         <div class="mx-10 grid gap-4 md:grid-cols-3 md:mx-20">
-            <article class="bg-[#dfc9bd] rounded-2xl">
+            <article class=" bg-[#A8BFA1] rounded-2xl">
                 <img class="rounded-t-2xl" src="assets/cat_testimonials.jpg" alt="Stockimage of a cat from: 大 董">
                 <header class="grid grid-cols-[60px_6fr_1fr] items-center gap-5 p-5">
                     <img class="size-15 rounded-full object-cover" src="assets/woman_testimonials.jpg"
@@ -514,7 +512,7 @@
                     the perfect home in the Bay Area. Their professionalism and attention to detail are unmatched.
                 </p>
             </article>
-            <article class="bg-[#dfc9bd] rounded-2xl">
+            <article class=" bg-[#A8BFA1] rounded-2xl">
                 <img class="rounded-t-2xl" src="assets/cat_testimonials.jpg" alt="Stockimage of a cat from: 大 董">
                 <header class="grid grid-cols-[60px_6fr_1fr] items-center gap-5 p-5">
                     <img class="size-15 rounded-full object-cover" src="assets/woman_testimonials.jpg"
@@ -537,7 +535,7 @@
                     the perfect home in the Bay Area. Their professionalism and attention to detail are unmatched.
                 </p>
             </article>
-            <article class="bg-[#dfc9bd] rounded-2xl">
+            <article class=" bg-[#A8BFA1] rounded-2xl">
                 <img class="rounded-t-2xl" src="assets/cat_testimonials.jpg" alt="Stockimage of a cat from: 大 董">
                 <header class="grid grid-cols-[60px_6fr_1fr] items-center gap-5 p-5">
                     <img class="size-15 rounded-full object-cover" src="assets/woman_testimonials.jpg"
@@ -561,15 +559,14 @@
                 </p>
             </article>
         </div>
-        <div class="hidden justify-center lg:flex" aria-hidden:"true">
-            <!-- TODO: lable -->
+        <div class="hidden justify-center lg:flex" aria-hidden="true">
             <a href="#slider">
-                <div class="bg-black text-white text-center text-2xl rounded-4xl w-10 h-10 m-5">
+                <div class="bg-[#2B1B12] hover:bg-[#2B3B32] text-white text-center text-2xl rounded-4xl w-10 h-10 m-5">
                     &lsaquo;
                 </div>
             </a>
             <a href="#slider">
-                <div class="bg-black text-white text-center text-2xl rounded-4xl w-10 h-10 m-5">
+                <div class="bg-[#2B1B12] hover:bg-[#2B3B32] text-white text-center text-2xl rounded-4xl w-10 h-10 m-5">
                     &rsaquo;
                 </div>
             </a>
@@ -630,7 +627,7 @@
                     </span>
                     <input class="bg-[#DDC7BB] rounded-xl pr-6 pl-10 py-4 w-full" type="email" placeholder="Enter your email address..." aria-label="Enter your email to communicate with us"> 
                </label>
-               <input class="bg-[#2B1B12] text-white rounded-xl py-4 px-10 mt-4 md:mt-0 md:ml-4" type="submit" value="Submit">
+               <input class="bg-[#2B1B12] hover:bg-[#2B3B32] text-white rounded-xl py-4 px-10 mt-4 md:mt-0 md:ml-4" type="submit" value="Submit">
           </form>
      </section>
 
