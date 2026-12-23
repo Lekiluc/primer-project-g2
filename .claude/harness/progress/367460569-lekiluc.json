@@ -1,0 +1,24 @@
+{
+  "student": "367460569-lekiluc",
+  "unlocks": [
+    {
+      "task": "T3",
+      "at": "2026-12-23T07:55:48.210Z",
+      "route": "written",
+      "branch": "T3-stats-row",
+      "commits": [
+        "beb3088e6c116f48be9bbf1a443a5370236d3713",
+        "a8b7574f264a5bc2ba5783413f8f0c575e76b8bb"
+      ]
+    },
+    {
+      "task": "T4",
+      "at": "2026-12-23T10:52:21.201Z",
+      "route": "written",
+      "branch": "T4-feature-cards",
+      "commits": [
+        "7af5e6602e3455b90b4acb3c2f5cd6ea8dfb1027"
+      ]
+    }
+  ]
+}
