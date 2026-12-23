@@ -1,0 +1,14 @@
+{
+  "student": "sebastianheick",
+  "unlocks": [
+    {
+      "task": "T1",
+      "at": "2026-12-23T11:53:14.142Z",
+      "route": "written",
+      "branch": "T1_nav_menu",
+      "commits": [
+        "e0050f553e9f583f0a7aff76a6668c61bdb93149"
+      ]
+    }
+  ]
+}
