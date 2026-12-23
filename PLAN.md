@@ -22,3 +22,11 @@ Sebastian - T6	Testimonials	Markup, styling, responsive layout
 Sebastian - T7	Get-help call to action, with its form	Markup, styling, responsive layout
 
 ?? - T8	Footer	Markup, styling, responsive layout
+
+
+T9s:
+Größe im Header
+Farben
+Schriftart
+Abstände vereinheitlichen --> Break points mobile Ansicht und md: rest erstmal auser Acht lassen
+
