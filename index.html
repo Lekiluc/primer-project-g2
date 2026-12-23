@@ -112,60 +112,71 @@
          image, and the search controls. A page has one h1, and this is where it
          goes. The search controls are real form elements even though nothing is
          submitted anywhere yet — a label belongs to every one of them. -->
-    <section id="hero" class="bg-[#fef7f2] py-12 mb-60">
-        <div class="container px-10 -mb-60">
-            <div class="flex flex-col md:flex-row">
-                <div class=" flex flex-col items-center gap-4">
-                    <h1 class="text-3xl font-extrabold">Find Your Dream Cat</h1>
-                    <p class="text-gray-600">Explore our curated selection of exquisite cats
-                        meticulously tailored to your unique dream cat vision.</p>
-                    <a href="#" id="signup"
-                        class="m-1 block text-white bg-[#2B1B12] rounded-md py-2 px-15 hover:bg-[#2B3B32]">sign up</a>
+         <!-- TODO Hero Text weiter nach rechts und aufpassen, dass nichts mit dem Form überlappt -->
+    <section id="hero" class="bg-[#FEF7F2] px-10 pt-12 -mb-30">
+        <div id="container-hero" class="flex flex-col md:flex-row md:items-center">
+            <div id="container-hero-text" class="flex flex-col items-center text-center gap-4 md:w-1/2">
+                <h1 class="text-4xl font-extrabold">Find Your Dream Cat</h1>
+                <p class="text-gray-600 max-w-70">Explore our curated selection of exquisite cats
+                    meticulously tailored to your unique dream cat vision.</p>
+                <a href="#" id="signup"
+                    class="m-1 block text-white bg-[#2B1B12] rounded-md py-2 px-15 hover:bg-[#2B3B32]">sign up</a>
+            </div>
+            <figure id="container-hero-image" class="m-6">
+                <img src="assets/hero-kitten.png" alt="Kitten to be adopted">
+            </figure>
+        </div>
+        <div id="container-search" class="flex-1 mb-12 -mt-20 justify-items-center">
+            <form id="container-search-form"
+                class="flex flex-col gap-6 bg-[#DDC7BB] m-6 p-6 rounded-xl max-w-[70%] md:flex-row">
+                <div class="relative md:flex-1">
+                    <label for="location" class="sr-only">Location</label>
+                    <input type="text" id="location" name="location" placeholder="Location"
+                        class="mt-1 w-full border bg-[#FBF5F1] border-gray-300 rounded-md shadow-sm py-2 px-3 pr-10 focus:outline-none focus:ring-blue-500 focus:border-blue-500" />
+                    <svg class="absolute right-3 top-1/2 -translate-y-1/2  text-[#695346]" aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                        <circle cx="12" cy="10" r="3" />
+                    </svg>
                 </div>
-                <figure class="m-6">
-                    <img src="assets/hero-kitten.png" alt="Kitten to be adopted">
-                </figure>
-            </div>
-            <div class="flex-1 mb-12 -mt-20">
-                <form class="flex flex-col gap-6 bg-[#DDC7BB] m-6 p-6 rounded-xl md:flex-row">
-                    <div class="relative md:flex-1">
-                        <label for="location" class="sr-only">Location</label>
-                        <input type="text" id="location" name="location" placeholder="Location"
-                            class="mt-1 w-full border bg-[#FBF5F1] border-gray-300 rounded-md shadow-sm py-2 px-3 pr-10 focus:outline-none focus:ring-blue-500 focus:border-blue-500" />
-                        <svg class="absolute right-3 top-1/2 -translate-y-1/2 text-[#695346]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
-                    </div>
-                    <div class="relative md:flex-1">
-                        <label for="size" class="sr-only">Size</label>
-                        <input type="text" id="size" name="size" placeholder="Size"
-                            class="mt-1  w-full border bg-[#FBF5F1] border-gray-300 rounded-md shadow-sm py-2 px-3 pr-10 focus:outline-none focus:ring-blue-500 focus:border-blue-500" />
-                        <svg class="absolute right-3 top-1/2 -translate-y-1/2 text-[#695346]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path
-                                d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
-                            <path d="m14.5 12.5 2-2" />
-                            <path d="m11.5 9.5 2-2" />
-                            <path d="m8.5 6.5 2-2" />
-                            <path d="m17.5 15.5 2-2" />
-                        </svg>
-                    </div>
-                    <div class="relative md:flex-1">
-                        <label for="colour" class="sr-only"></label>
-                        <input type="text" id="colour" name="colour" placeholder="Colour"
-                            class="mt-1 w-full border bg-[#FBF5F1] border-gray-300 rounded-md shadow-sm py-2 px-3 pr-10 focus:outline-none focus:ring-blue-500 focus:border-blue-500" />
-                        <svg class="absolute right-3 top-1/2 -translate-y-1/2 text-[#695346]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <path
-                                d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" />
-                            <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
-                            <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
-                            <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
-                            <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
-                        </svg>
-                    </div>
-                    <button type="submit"
-                        class="mt-1 w-full md:flex-1 text-white bg-[#2B1B12] rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500 hover:bg-[#2B3B32]">search</button>
-                </form>
-            </div>
+                <div class="relative md:flex-1">
+                    <label for="size" class="sr-only">Size</label>
+                    <input type="text" id="size" name="size" placeholder="Size"
+                        class="mt-1  w-full border bg-[#FBF5F1] border-gray-300 rounded-md shadow-sm py-2 px-3 pr-10 focus:outline-none focus:ring-blue-500 focus:border-blue-500" />
+                    <svg class="absolute right-3 top-1/2 -translate-y-1/2 text-[#695346]" aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
+                        <path d="m14.5 12.5 2-2" />
+                        <path d="m11.5 9.5 2-2" />
+                        <path d="m8.5 6.5 2-2" />
+                        <path d="m17.5 15.5 2-2" />
+                    </svg>
+                </div>
+                <div class="relative md:flex-1">
+                    <label for="colour" class="sr-only"></label>
+                    <input type="text" id="colour" name="colour" placeholder="Colour"
+                        class="mt-1 w-full border bg-[#FBF5F1] border-gray-300 rounded-md shadow-sm py-2 px-3 pr-10 focus:outline-none focus:ring-blue-500 focus:border-blue-500" />
+                    <svg class="absolute right-3 top-1/2 -translate-y-1/2 text-[#695346]" aria-hidden="true"
+                        xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" />
+                        <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                        <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                        <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                        <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                    </svg>
+                </div>
+                <button type="submit"
+                    class="mt-1 w-full md:flex-1 text-white bg-[#2B1B12] rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-blue-500 focus:border-blue-500 hover:bg-[#2B3B32]">search</button>
+            </form>
+        </div>
+        <div id="container-space" class="mb-50 bg-white]">
+            <!-- Abstand hinzufügen, damit der Background in der Mitte des Forms aufhört (optional) -->
         </div>
     </section>
 
@@ -214,6 +225,51 @@
          Four cards, each an icon, a short heading and a sentence. They are a
          set, and there is markup that says "these are a set". Watch your heading
          levels: these sit under the section's own heading. -->
+         <section class="m-5 mt-15">
+          <h2 class="font-extrabold text-2xl mb-4 md:text-4xl md:text-center">Why Choose Our Cats</h2>
+          <p class="md:mx-auto md:text-center">Our cats are raised with love, care, and attention. Every furry friend is unique, healthy, and ready to fill your home with endless cuddles and happiness!</p>
+
+           <ul class="grid m-7 gap-6 md:grid-cols-2 lg:grid-cols-4">
+               <li class="rounded-2xl bg-[#DCC6BD] p-4">    
+                    <div>
+                         <img class="mb-3 bg-[#FBF5F1] rounded-2xl p-3" src="assets/cat.svg" alt="">
+                         <h3 class="font-bold mb-3">Expert Cat Guidance</h3>
+                         <p>Our cats receive loving care and attention to keep them happy, healthy, and full of life.</p>
+                         
+                    </div>
+               </li> 
+
+               <li class="rounded-2xl bg-[#DCC6BD] p-4">
+                    <div>
+                         <img class="mb-3 bg-[#FBF5F1] rounded-2xl p-3" src="assets/paw-print.svg" alt="">
+                         <h3 class="font-bold mb-3">Personalized Cats</h3>
+                         <p>We help you find a cat whose personality fits perfectly with your family and lifestyle.</p>
+                         
+                    </div>
+               </li>
+               
+               <li class="rounded-2xl bg-[#DCC6BD] p-4">
+                    <div>
+                         <img class="mb-3 bg-[#FBF5F1] rounded-2xl p-3" src="assets/shield-check.svg" alt="">
+                         <h3 class="font-bold mb-3">Transparent Cats</h3>
+                         <p>Our adoption process is simple and transparent, making every step easy and stress-free.</p>
+                       
+                    </div>
+               </li>
+
+               <li class="rounded-2xl bg-[#DCC6BD] p-4">
+                    <div>
+                         <img class="mb-3 bg-[#FBF5F1] rounded-2xl p-3" src="assets/award.svg" alt="">
+                         <h3 class="font-bold mb-3">Exceptional Cats</h3>
+                         <p>We are here to support you and your furry friend, even after adoption.</p>
+                         
+                    </div>
+               </li>     
+          </ul>
+
+
+
+         </section>
 
     <!-- T5 — Popular residences: the property cards.
          Three cards, each with a photo, a location, the beds-and-baths details
@@ -221,102 +277,362 @@
          different content, so whatever you get right once you get right three
          times — and whatever you get wrong, likewise. Every image needs alt
          text that says something. -->
+    <section class="bg-[#FEF7F2] my-10 mb-28">
+        <h2 class="text-3xl font-extrabold text-center lg:max-w-[25%] mx-auto mb-10">Our Popular Cats</h2>
+        <div class="flex flex-wrap gap-4 justify-center mx-10">
+            <!-- class="flex flex-col gap-6 bg-[#DDC7BB] m-6 p-6 rounded-xl md:flex-row -->
+            <article class="basis-50 shrink grow bg-[#dfc9bd] min-w-10 rounded-2xl overflow-hidden">
+                <img class="" src="assets/cat_testimonials.jpg" alt="cat layng on the side">
+                <div class="px-10">
+                    <h3 class="py-2 text-center font-bold">The First One</h3>
+                    <div class="flex flex-wrap gap-x-10 justify-center">
+                        <div class="flex flex-wrap gap-x-10">
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                                <p class="whitespace-nowrap">San Francisco</p>
+                            </div>
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" />
+                                    <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                                    <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                                    <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                                    <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                                </svg>
+                                <p class="whitespace-nowrap">orange</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-x-10">
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
+                                    <path d="m14.5 12.5 2-2" />
+                                    <path d="m11.5 9.5 2-2" />
+                                    <path d="m8.5 6.5 2-2" />
+                                    <path d="m17.5 15.5 2-2" />
+                                </svg>
+                                <p class="whitespace-nowrap">small</p>
+                            </div>
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <rect width="20" height="12" x="2" y="6" rx="2" />
+                                    <circle cx="12" cy="12" r="2" />
+                                    <path d="M6 12h.01M18 12h.01" />
+                                </svg>
+                                <p class="whitespace-nowrap">$500</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="my-4 block text-white bg-[#2B1B12] rounded-md py-2 px-2 text-center hover:bg-[#2B3B32]"
+                        href="#">see
+                        details</a>
+                </div>
+            </article>
+            <article class="basis-50 shrink grow bg-[#dfc9bd] min-w-10 rounded-2xl overflow-hidden">
+                <img class="" src="assets/cat_testimonials.jpg" alt="cat layng on the side">
+                <div class="px-10">
+                    <h3 class="py-2 text-center font-bold">The First One</h3>
+                    <div class="flex flex-wrap gap-x-10 justify-center">
+                        <div class="flex flex-wrap gap-x-10">
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                                <p class="whitespace-nowrap">San Francisco</p>
+                            </div>
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" />
+                                    <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                                    <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                                    <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                                    <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                                </svg>
+                                <p class="whitespace-nowrap">orange</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-x-10">
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
+                                    <path d="m14.5 12.5 2-2" />
+                                    <path d="m11.5 9.5 2-2" />
+                                    <path d="m8.5 6.5 2-2" />
+                                    <path d="m17.5 15.5 2-2" />
+                                </svg>
+                                <p class="whitespace-nowrap">small</p>
+                            </div>
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <rect width="20" height="12" x="2" y="6" rx="2" />
+                                    <circle cx="12" cy="12" r="2" />
+                                    <path d="M6 12h.01M18 12h.01" />
+                                </svg>
+                                <p class="whitespace-nowrap">$500</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="my-4 block text-white bg-[#2B1B12] rounded-md py-2 px-2 text-center hover:bg-[#2B3B32]"
+                        href="#">see
+                        details</a>
+                </div>
+            </article>
+            <article class="basis-50 shrink grow bg-[#dfc9bd] min-w-10 rounded-2xl overflow-hidden">
+                <img class="" src="assets/cat_testimonials.jpg" alt="cat layng on the side">
+                <div class="px-10">
+                    <h3 class="py-2 text-center font-bold">The First One</h3>
+                    <div class="flex flex-wrap gap-x-10 justify-center">
+                        <div class="flex flex-wrap gap-x-10">
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                                <p class="whitespace-nowrap">San Francisco</p>
+                            </div>
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" />
+                                    <circle cx="13.5" cy="6.5" r=".5" fill="currentColor" />
+                                    <circle cx="17.5" cy="10.5" r=".5" fill="currentColor" />
+                                    <circle cx="6.5" cy="12.5" r=".5" fill="currentColor" />
+                                    <circle cx="8.5" cy="7.5" r=".5" fill="currentColor" />
+                                </svg>
+                                <p class="whitespace-nowrap">orange</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-x-10">
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" />
+                                    <path d="m14.5 12.5 2-2" />
+                                    <path d="m11.5 9.5 2-2" />
+                                    <path d="m8.5 6.5 2-2" />
+                                    <path d="m17.5 15.5 2-2" />
+                                </svg>
+                                <p class="whitespace-nowrap">small</p>
+                            </div>
+                            <div class="flex items-center gap-2 py-2">
+                                <svg class="shrink-0 text-[#695346]" aria-hidden="true"
+                                    xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <rect width="20" height="12" x="2" y="6" rx="2" />
+                                    <circle cx="12" cy="12" r="2" />
+                                    <path d="M6 12h.01M18 12h.01" />
+                                </svg>
+                                <p class="whitespace-nowrap">$500</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="my-4 block text-white bg-[#2B1B12] rounded-md py-2 px-2 text-center hover:bg-[#2B3B32]"
+                        href="#">see
+                        details</a>
+                </div>
+            </article>
+        </div>
+    </section>
 
     <!-- T6 — Testimonials.
          Three quotes, each with a name and a face. There is an element for a
          quotation and an element for saying who said it; using them is the
          point of FR004. The carousel dots in the design can stay as plain
          markup — nothing has to move. -->
-     <section class="bg-[#FEF7F2] py-10 mb-20">
-          <h2 class="text-4xl font-extrabold text-center lg:max-w-[25%] mx-auto mb-10">
-               What People Say
-               About Dewllo
-          </h2>
-          <!-- TODO: change color -->
-          <div class="mx-10 grid gap-4 lg:grid-cols-3 lg:mx-20">
-               <article class="bg-[#dfc9bd] rounded-2xl">
-                    <img class="rounded-t-2xl" src="assets/cat_testimonials.jpg" alt="Stockimage of a cat from: 大 董">
-                    <header class="grid grid-cols-[60px_6fr_1fr] items-center gap-5 p-5">
-                         <img class="size-15 rounded-full object-cover" src="assets/woman_testimonials.jpg" alt="Stockimage of a Woman from: Mica Bassa">
-                         <div>
-                              <h3 class="text-xl font-bold">
-                                   Sarah Nguyen
-                              </h3>
-                              <p class="mt-2 font-medium">
-                                   San Francisco
-                              </p>
-                         </div>
-                         <div class="flex text-xs items-center gap-2 rounded-lg bg-white px-3 py-1 mt-10">
-                              <span class="text-yellow-400">★</span>
-                              <span class="font-bold">4.5</span>
-                         </div>
-                    </header>
-                    <p class="m-5">
-                         Dwello truly cares about their clients. They listened to my needs and preferences and helped me find the perfect home in the Bay Area. Their professionalism and attention to detail are unmatched.
-                    </p>
-               </article>
-               <article class="bg-[#dfc9bd] rounded-2xl">
-                    <img class="rounded-t-2xl" src="assets/cat_testimonials.jpg" alt="Stockimage of a cat from: 大 董">
-                    <header class="grid grid-cols-[60px_6fr_1fr] items-center gap-5 p-5">
-                         <img class="size-15 rounded-full object-cover" src="assets/woman_testimonials.jpg" alt="Stockimage of a Woman from: Mica Bassa">
-                         <div>
-                              <h3 class="text-xl font-bold">
-                                   Sarah Nguyen
-                              </h3>
-                              <p class="mt-2 font-medium">
-                                   San Francisco
-                              </p>
-                         </div>
-                         <div class="flex text-xs items-center gap-2 rounded-lg bg-white px-3 py-1 mt-10">
-                              <span class="text-yellow-400">★</span>
-                              <span class="font-bold">4.5</span>
-                         </div>
-                    </header>
-                    <p class="m-5">
-                         Dwello truly cares about their clients. They listened to my needs and preferences and helped me find the perfect home in the Bay Area. Their professionalism and attention to detail are unmatched.
-                    </p>
-               </article>
-               <article class="bg-[#dfc9bd] rounded-2xl">
-                    <img class="rounded-t-2xl" src="assets/cat_testimonials.jpg" alt="Stockimage of a cat from: 大 董">
-                    <header class="grid grid-cols-[60px_6fr_1fr] items-center gap-5 p-5">
-                         <img class="size-15 rounded-full object-cover" src="assets/woman_testimonials.jpg" alt="Stockimage of a Woman from: Mica Bassa">
-                         <div>
-                              <h3 class="text-xl font-bold">
-                                   Sarah Nguyen
-                              </h3>
-                              <p class="mt-2 font-medium">
-                                   San Francisco
-                              </p>
-                         </div>
-                         <div class="flex text-xs items-center gap-2 rounded-lg bg-white px-3 py-1 mt-10">
-                              <span class="text-yellow-400">★</span>
-                              <span class="font-bold">4.5</span>
-                         </div>
-                    </header>
-                    <p class="m-5">
-                         Dwello truly cares about their clients. They listened to my needs and preferences and helped me find the perfect home in the Bay Area. Their professionalism and attention to detail are unmatched.
-                    </p>
-               </article>
-          </div>
-          <div class="hidden justify-center lg:flex" aria-hidden:"true">
-               <!-- TODO: lable -->
-               <a href="#slider">
-                    <div class="bg-black text-white text-center text-2xl rounded-4xl w-10 h-10 m-5">
-                         &lsaquo;
+    <section class="bg-[#FEF7F2] py-10 mb-20">
+        <h2 class="text-3xl font-extrabold text-center lg:max-w-[25%] mx-auto mb-10">
+            What People Say
+            About Dewllo
+        </h2>
+        <!-- TODO: change color -->
+        <div class="mx-10 grid gap-4 md:grid-cols-3 md:mx-20">
+            <article class="bg-[#dfc9bd] rounded-2xl">
+                <img class="rounded-t-2xl" src="assets/cat_testimonials.jpg" alt="Stockimage of a cat from: 大 董">
+                <header class="grid grid-cols-[60px_6fr_1fr] items-center gap-5 p-5">
+                    <img class="size-15 rounded-full object-cover" src="assets/woman_testimonials.jpg"
+                        alt="Stockimage of a Woman from: Mica Bassa">
+                    <div>
+                        <h3 class="text-xl font-bold">
+                            Sarah Nguyen
+                        </h3>
+                        <p class="mt-2 font-medium">
+                            San Francisco
+                        </p>
                     </div>
-               </a>
-               <a href="#slider">
-                    <div class="bg-black text-white text-center text-2xl rounded-4xl w-10 h-10 m-5">
-                         &rsaquo;
+                    <div class="flex text-xs items-center gap-2 rounded-lg bg-white px-3 py-1 mt-10">
+                        <span class="text-yellow-400">★</span>
+                        <span class="font-bold">4.5</span>
                     </div>
-               </a>
-          </div>
-     </section>
+                </header>
+                <p class="m-5">
+                    Dwello truly cares about their clients. They listened to my needs and preferences and helped me find
+                    the perfect home in the Bay Area. Their professionalism and attention to detail are unmatched.
+                </p>
+            </article>
+            <article class="bg-[#dfc9bd] rounded-2xl">
+                <img class="rounded-t-2xl" src="assets/cat_testimonials.jpg" alt="Stockimage of a cat from: 大 董">
+                <header class="grid grid-cols-[60px_6fr_1fr] items-center gap-5 p-5">
+                    <img class="size-15 rounded-full object-cover" src="assets/woman_testimonials.jpg"
+                        alt="Stockimage of a Woman from: Mica Bassa">
+                    <div>
+                        <h3 class="text-xl font-bold">
+                            Sarah Nguyen
+                        </h3>
+                        <p class="mt-2 font-medium">
+                            San Francisco
+                        </p>
+                    </div>
+                    <div class="flex text-xs items-center gap-2 rounded-lg bg-white px-3 py-1 mt-10">
+                        <span class="text-yellow-400">★</span>
+                        <span class="font-bold">4.5</span>
+                    </div>
+                </header>
+                <p class="m-5">
+                    Dwello truly cares about their clients. They listened to my needs and preferences and helped me find
+                    the perfect home in the Bay Area. Their professionalism and attention to detail are unmatched.
+                </p>
+            </article>
+            <article class="bg-[#dfc9bd] rounded-2xl">
+                <img class="rounded-t-2xl" src="assets/cat_testimonials.jpg" alt="Stockimage of a cat from: 大 董">
+                <header class="grid grid-cols-[60px_6fr_1fr] items-center gap-5 p-5">
+                    <img class="size-15 rounded-full object-cover" src="assets/woman_testimonials.jpg"
+                        alt="Stockimage of a Woman from: Mica Bassa">
+                    <div>
+                        <h3 class="text-xl font-bold">
+                            Sarah Nguyen
+                        </h3>
+                        <p class="mt-2 font-medium">
+                            San Francisco
+                        </p>
+                    </div>
+                    <div class="flex text-xs items-center gap-2 rounded-lg bg-white px-3 py-1 mt-10">
+                        <span class="text-yellow-400">★</span>
+                        <span class="font-bold">4.5</span>
+                    </div>
+                </header>
+                <p class="m-5">
+                    Dwello truly cares about their clients. They listened to my needs and preferences and helped me find
+                    the perfect home in the Bay Area. Their professionalism and attention to detail are unmatched.
+                </p>
+            </article>
+        </div>
+        <div class="hidden justify-center lg:flex" aria-hidden:"true">
+            <!-- TODO: lable -->
+            <a href="#slider">
+                <div class="bg-black text-white text-center text-2xl rounded-4xl w-10 h-10 m-5">
+                    &lsaquo;
+                </div>
+            </a>
+            <a href="#slider">
+                <div class="bg-black text-white text-center text-2xl rounded-4xl w-10 h-10 m-5">
+                    &rsaquo;
+                </div>
+            </a>
+        </div>
+    </section>
 
     <!-- T7 — Get-help call to action, with its form.
          A heading, a line of copy, an input and a button. It is a form: it needs
          a form element, a label the input is actually tied to, and an input type
          that suits what is being typed. It does not need to send anywhere. -->
+     <section class="w-[75%] mx-auto">
+          <h2 class="text-4xl text-center">
+               Do You Have Any Questions?<br>
+               Get Help From Us
+          </h2>
+          <ul class="flex flex-col justify-center my-15 text-[#543E32] md:flex-row">
+               <li class="flex items-center mb-5 md:mb-0">
+                    <span aria-hidden="true">
+                         <svg class="mx-4" width="20" height="20" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                              <rect width="26" height="26" fill="url(#pattern0_1_231)"/>
+                              <defs>
+                              <pattern id="pattern0_1_231" patternContentUnits="objectBoundingBox" width="1" height="1">
+                              <use xlink:href="#image0_1_231" transform="scale(0.0104167)"/>
+                              </pattern>
+                              <image id="image0_1_231" width="96" height="96" preserveAspectRatio="none" xlink:href="data:image/png;base64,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"/>
+                              </defs>
+                         </svg>
+                    </span>
+                    Chat live with our support team
+               </li>
+               <li class="flex items-center">
+                    <span aria-hidden="true">
+                         <svg class="mx-4" width="20" height="20" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                              <rect width="26" height="26" fill="url(#pattern0_1_232)"/>
+                              <defs>
+                              <pattern id="pattern0_1_232" patternContentUnits="objectBoundingBox" width="1" height="1">
+                              <use xlink:href="#image0_1_231" transform="scale(0.0104167)"/>
+                              </pattern>
+                              <image id="image0_1_231" width="96" height="96" preserveAspectRatio="none" xlink:href="data:image/png;base64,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"/>
+                              </defs>
+                         </svg>
+                    </span>
+                    Browse our FAQ
+               </li>
+          </ul>
+          <form action="" class="flex flex-col justify-center mb-10 md:flex-row md:h-13">
+               <label class="relative md:w-[50%]">
+                    <span class="absolute inset-y-0 left-0 flex items-center pl-3 md:pt-1 pointer-events-none" aria-hidden="true">
+                         <svg width="18" height="18" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                              <rect width="22" height="22" fill="url(#pattern0_1_235)"/>
+                              <defs>
+                              <pattern id="pattern0_1_235" patternContentUnits="objectBoundingBox" width="1" height="1">
+                              <use xlink:href="#image0_1_235" transform="scale(0.0104167)"/>
+                              </pattern>
+                              <image id="image0_1_235" width="96" height="96" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAACXBIWXMAAAsTAAALEwEAmpwYAAADqUlEQVR4nO2cPWhUQRSFBwUFQbsUCmqjFomYnbshRbIzwS5FFLNzHxEES1tLS1tF/NfC1tJKsNBC+4iFQkivBO1NIhYmRGazqyGQn92Zt3fm7fngwhLY3XfPuTPnkUmeUgAAAAAAAAAAAAAAAAAAANtwk6MjztJTZ2nRGVplSxuDXM7QaluLJ0WjNlzawExPnzncFn5dumlOtFraGP3YaxVV/GJ4+BBb/U66Qc6knKG3XrNoBrClB9JNcXal70URf65x4Zwzek2+IcqqvGZNWzsbYfr1PelmONNyhu6GG2Dok3QjnGk5qz8GG9Bs1K+woSXpZji3MrTktVMxmKnXj7ChO8gC2sfU07oz9OLa+PgxFZtiarTml5X4dNlk60th6uOqTG4rdaCwdIOtXk6g4Y00Sv9yVt8qiuKg6hdXJ/QJNvqVfPMkLf6b5kV9WknRtPqSs/rbAAr/g23tukqBQQppV2bIhlL1kHaGPpcestvxe1wxWT812CGtuw7ZWVM/7gy9VKG0nV/t9gKqE9K6q5DtDKCz+qd/vwoldAnmGtLO0vduQ3Z2sjbKVs9v/RwVyk4hdHli4mgVQ9r1ELKd/tjoP9s/T4Wy24QUjRpXKaRdDyvcNWiGDX3d6TNVKHtfeG8h3dkjOfOQ3euzVShlNZBOSOtSB0iFUvYSbgqFdKyQTcqAHELaRQ7Z5AxIOaRdCSGbrAFphbQuLWQzMKD3kHYRBJAeABVKvCnsb0g7H7JT9aLskM3KgH6EtAsI2TJuAlQosS+ozJB2AiGbrQFx92gtFrIVMIC8gMuFpZvdCDhnxk6ypde+/Ov9vs9/h/+ufp1XqDwMoL6cOJURspUygHsM6ZR/HR588f2+YA4IaYmQrawB3GNI9ztkB8AA6uouJ7XzhooYQPsK6RRP3CplALf/88RZ/bBo1Ib+Cd+oDfmfpXjmXDkD+L8RvzdvKfX85mv5axooAziTggEWBohPIWMFyAvB2ILkxWCBQgZYGCA+hYwVIC8EYwuSF4MFChlgYYD4FDJWgLwQjC1IXgwWKGSAhQHiU8hYAfJCcK5bkDO0It0EZ1r+XDrcAEuL0o1wrmX0QoQVoB+JN2LzLGfofrABs1Nj51M87ObEq/XHA5OjI8EGtFfBc+mGOLPyz5JWsfCP4XVWf5BuivOp91EfXdwxga1+hu2Idpl6vdZ6inps8bfi97XWs6SNXsAtKvmtZsVr4TWJtucDAAAAAAAAAAAAAAAAAEBVib/Vtd+sMjHpDQAAAABJRU5ErkJggg=="/>
+                              </defs>
+                         </svg>
+                    </span>
+                    <input class="bg-[#DDC7BB] rounded-xl pr-6 pl-10 py-4 w-full" type="email" placeholder="Enter your email address..." aria-label="Enter your email to communicate with us"> 
+               </label>
+               <input class="bg-[#2B1B12] text-white rounded-xl py-4 px-10 mt-4 md:mt-0 md:ml-4" type="submit" value="Submit">
+          </form>
+     </section>
 
     <!-- T8 — Footer.
          The logo, the columns of links, whatever legal text you decide belongs.
